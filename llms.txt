@@ -44,6 +44,7 @@
 - https://brittuf.github.io/agentstack-atlas/pricing/relevance-ai/
 - https://brittuf.github.io/agentstack-atlas/pricing/crewai/
 - https://brittuf.github.io/agentstack-atlas/pricing/gumloop/
+- https://brittuf.github.io/agentstack-atlas/pricing/activepieces/
 - https://brittuf.github.io/agentstack-atlas/pricing/cursor/
 - https://brittuf.github.io/agentstack-atlas/pricing/perplexity/
 - https://brittuf.github.io/agentstack-atlas/pricing/chatgpt/
@@ -168,3 +169,4 @@
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/plumbers-hvac/tidio-lyro/
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/property-managers/freshdesk-freddy-ai/
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/dental-clinics/intercom-fin/
+- https://brittuf.github.io/agentstack-atlas/pricing/ai-agent-builders/
