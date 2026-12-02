@@ -170,3 +170,13 @@
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/property-managers/freshdesk-freddy-ai/
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/dental-clinics/intercom-fin/
 - https://brittuf.github.io/agentstack-atlas/pricing/ai-agent-builders/
+- https://brittuf.github.io/agentstack-atlas/stack/jobber-receptionist/
+- https://brittuf.github.io/agentstack-atlas/stack/newo-ai/
+- https://brittuf.github.io/agentstack-atlas/stack/phonely/
+- https://brittuf.github.io/agentstack-atlas/stack/trillet/
+- https://brittuf.github.io/agentstack-atlas/stack/activepieces/
+- https://brittuf.github.io/agentstack-atlas/ai-agents-for/plumbers-hvac/jobber-receptionist/
+- https://brittuf.github.io/agentstack-atlas/ai-agents-for/plumbers-hvac/newo-ai/
+- https://brittuf.github.io/agentstack-atlas/ai-agents-for/dental-clinics/newo-ai/
+- https://brittuf.github.io/agentstack-atlas/ai-agents-for/restaurants/newo-ai/
+- https://brittuf.github.io/agentstack-atlas/ai-agents-for/property-managers/phonely/
