@@ -181,3 +181,4 @@
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/dental-clinics/newo-ai/
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/restaurants/newo-ai/
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/property-managers/phonely/
+- https://brittuf.github.io/agentstack-atlas/pricing/ai-meeting-notetakers/
