@@ -182,3 +182,9 @@
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/restaurants/newo-ai/
 - https://brittuf.github.io/agentstack-atlas/ai-agents-for/property-managers/phonely/
 - https://brittuf.github.io/agentstack-atlas/pricing/ai-meeting-notetakers/
+- https://brittuf.github.io/agentstack-atlas/stack/otter-ai/
+- https://brittuf.github.io/agentstack-atlas/stack/fireflies-ai/
+- https://brittuf.github.io/agentstack-atlas/stack/fathom/
+- https://brittuf.github.io/agentstack-atlas/stack/granola/
+- https://brittuf.github.io/agentstack-atlas/stack/aisdr/
+- https://brittuf.github.io/agentstack-atlas/ai-agents-for/property-managers/fireflies-ai/
